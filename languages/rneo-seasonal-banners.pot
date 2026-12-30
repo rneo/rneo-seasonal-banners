@@ -1,0 +1,685 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rneo-seasonal-banners\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.8; wp-4.9.16\n"
+"X-Domain: rneo-seasonal-banners"
+
+msgid "Background color:"
+msgstr ""
+
+msgid "Background image:"
+msgstr ""
+
+msgid "Banner content:"
+msgstr ""
+
+msgid "Choose from library"
+msgstr ""
+
+msgid "Close icon color (X):"
+msgstr ""
+
+msgid "Close inside container:"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Enable banner:"
+msgstr ""
+
+msgid "Font color:"
+msgstr ""
+
+msgid "https://rneo.pl"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Rneo.pl"
+msgstr ""
+
+msgid "Choose an image from the media library"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Use this image"
+msgstr ""
+
+msgid "Preview is on: you can see the banner."
+msgstr ""
+
+msgid "Preview only for me:"
+msgstr ""
+
+msgid "Your account sees the banner even when it is disabled or outside the dates. Each administrator has their own switch. Closing the banner is not remembered in preview."
+msgstr ""
+
+msgid "Display from:"
+msgstr ""
+
+msgid "Empty: starts immediately."
+msgstr ""
+
+msgid "Display to:"
+msgstr ""
+
+msgid "Empty: no end date."
+msgstr ""
+
+msgid "Current site time:"
+msgstr ""
+
+msgid "Close icon hover color (X):"
+msgstr ""
+
+msgid "Empty: no change on hover."
+msgstr ""
+
+msgid "Display"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "View site"
+msgstr ""
+
+msgid "Visibility"
+msgstr ""
+
+msgid "Schedule"
+msgstr ""
+
+msgid "Background"
+msgstr ""
+
+msgid "Version:"
+msgstr ""
+
+msgid "Manual:"
+msgstr ""
+
+msgid "Banner preview"
+msgstr ""
+
+msgid "Desktop"
+msgstr ""
+
+msgid "Tablet"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Exactly as on the site, with the theme styles."
+msgstr ""
+
+msgid "The site could not be loaded: preview without the theme styles."
+msgstr ""
+
+msgid "Large screen"
+msgstr ""
+
+msgid "Changes"
+msgstr ""
+
+msgid "The page cache (WP Rocket, LiteSpeed, W3 Total Cache, WP Super Cache, WP Fastest Cache, SiteGround, Cache Enabler) is cleared after saving and on both dates."
+msgstr ""
+
+msgid "Theme header"
+msgstr ""
+
+msgid "CSS selectors. Empty: off."
+msgstr ""
+
+msgid "Sticky element:"
+msgstr ""
+
+msgid "Moved below the banner while it is visible."
+msgstr ""
+
+msgid "Header with a fixed height:"
+msgstr ""
+
+msgid "Gets automatic height and a static position."
+msgstr ""
+
+msgid "Sticky bar in the header:"
+msgstr ""
+
+msgid "Displayed above the banner."
+msgstr ""
+
+msgid "Slide in after page load:"
+msgstr ""
+
+msgid "Yes: the banner slides in once the whole page has loaded and moves the content down. No: the banner is visible immediately, without moving the content."
+msgstr ""
+
+msgid "Background image on phones:"
+msgstr ""
+
+msgid "Up to 767 px, fills the whole banner. Empty: the same image."
+msgstr ""
+
+msgid "Where and for how long"
+msgstr ""
+
+msgid "Show on:"
+msgstr ""
+
+msgid "Whole site"
+msgstr ""
+
+msgid "Home page only"
+msgstr ""
+
+msgid "Selected pages only"
+msgstr ""
+
+msgid "Whole site except selected pages"
+msgstr ""
+
+msgid "Hide on phones:"
+msgstr ""
+
+msgid "Screens up to 767 px."
+msgstr ""
+
+msgid "Hide on tablets and computers:"
+msgstr ""
+
+msgid "Screens from 768 px."
+msgstr ""
+
+msgid "Remember closing (days):"
+msgstr ""
+
+msgid "0: until the browser is closed."
+msgstr ""
+
+msgid "Button"
+msgstr ""
+
+msgid "Shown when the text and the address are filled in."
+msgstr ""
+
+msgid "Button text:"
+msgstr ""
+
+msgid "Button address (URL):"
+msgstr ""
+
+msgid "Open in a new tab:"
+msgstr ""
+
+msgid "Button color:"
+msgstr ""
+
+msgid "Button text color:"
+msgstr ""
+
+msgid "The banner is hidden at this width."
+msgstr ""
+
+msgid "You do not have permission to do this."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
+msgid "Tools"
+msgstr ""
+
+msgid "Default settings restored."
+msgstr ""
+
+msgid "Statistics cleared."
+msgstr ""
+
+msgid "The file could not be imported. Choose a file exported from this plugin."
+msgstr ""
+
+msgid "Polylang: enter the translations in Languages > Translations. Save the settings here first."
+msgstr ""
+
+msgid "WPML: enter the translations in WPML > String Translation. Save the settings here first."
+msgstr ""
+
+msgid "Count views and closings:"
+msgstr ""
+
+msgid "Only daily totals are stored, without personal data or cookies. Each view sends one request to the server. Administrators are not counted."
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Kept for 90 days."
+msgstr ""
+
+msgid "Period"
+msgstr ""
+
+msgid "Views"
+msgstr ""
+
+msgid "Closings"
+msgstr ""
+
+msgid "Button clicks"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Last 7 days"
+msgstr ""
+
+msgid "Last 30 days"
+msgstr ""
+
+msgid "Last 90 days"
+msgstr ""
+
+msgid "Clear all statistics?"
+msgstr ""
+
+msgid "Clear statistics"
+msgstr ""
+
+msgid "No data yet."
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Download file"
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Default settings"
+msgstr ""
+
+msgid "Restore defaults"
+msgstr ""
+
+msgid "Restore all settings to default? This cannot be undone."
+msgstr ""
+
+msgid "Christmas"
+msgstr ""
+
+msgid "Easter"
+msgstr ""
+
+msgid "Black Friday"
+msgstr ""
+
+msgid "Own banner"
+msgstr ""
+
+msgid "%s (copy)"
+msgstr ""
+
+msgid "Banners"
+msgstr ""
+
+msgid "Rneo Seasonal Banners"
+msgstr ""
+
+msgid "Seasonal Banners"
+msgstr ""
+
+msgid "Rneo Seasonal Banners: two copies of the plugin are active. Deactivate one of them. The banners are kept."
+msgstr ""
+
+msgid "Position"
+msgstr ""
+
+msgid "Show the banner:"
+msgstr ""
+
+msgid "At the top of the page"
+msgstr ""
+
+msgid "At the bottom of the screen"
+msgstr ""
+
+msgid "The bottom banner does not move the theme header. It adds a space at the end of the page so that the footer is not covered."
+msgstr ""
+
+msgid "We wish all our customers a joyful Christmas,"
+msgstr ""
+
+msgid "a lot of success at work and in private life, and all the best in the coming New Year."
+msgstr ""
+
+msgid "Happy New Year!"
+msgstr ""
+
+msgid "Thank you for being with us."
+msgstr ""
+
+msgid "Valentine is coming!"
+msgstr ""
+
+msgid "Give someone you love something special."
+msgstr ""
+
+msgid "Happy Easter,"
+msgstr ""
+
+msgid "full of faith, hope and love."
+msgstr ""
+
+msgid "We are on vacation."
+msgstr ""
+
+msgid "We will reply to messages when we are back. Have a great summer!"
+msgstr ""
+
+msgid "The best prices for a few days only."
+msgstr ""
+
+msgid "Business break."
+msgstr ""
+
+msgid "Orders placed during this time will be processed after the break."
+msgstr ""
+
+msgid "See the offer"
+msgstr ""
+
+msgid "Banner content"
+msgstr ""
+
+msgid "New Year"
+msgstr ""
+
+msgid "Valentine Day"
+msgstr ""
+
+msgid "Vacation"
+msgstr ""
+
+msgid "Business break"
+msgstr ""
+
+msgid "Last 30 days: views %1$s, clicks %2$s"
+msgstr ""
+
+msgid "Drag to change the order"
+msgstr ""
+
+msgid "Countdown"
+msgstr ""
+
+msgid "Count down to the end date:"
+msgstr ""
+
+msgid "Needs the \"Display to\" date in Schedule. The banner disappears when the time runs out."
+msgstr ""
+
+msgid "every year"
+msgstr ""
+
+msgid "Overlaps with: %s. The banner higher on the list is shown first."
+msgstr ""
+
+msgid "Repeat every year:"
+msgstr ""
+
+msgid "Needs both dates, less than a year apart. After the end date the banner waits for the same dates next year."
+msgstr ""
+
+msgid "Scheduled: %d"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "End date before the start date"
+msgstr ""
+
+msgid "Ended"
+msgstr ""
+
+msgid "Waiting for the start date"
+msgstr ""
+
+msgid "Visible to visitors"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Banner added. It is disabled."
+msgstr ""
+
+msgid "Copy created. It is disabled."
+msgstr ""
+
+msgid "Banner deleted."
+msgstr ""
+
+msgid "Banner status changed."
+msgstr ""
+
+msgid "Order changed."
+msgstr ""
+
+msgid "Banners imported. They are disabled."
+msgstr ""
+
+msgid "This banner no longer exists."
+msgstr ""
+
+msgid "All banners"
+msgstr ""
+
+msgid "Visible to visitors: %d"
+msgstr ""
+
+msgid "Your banners"
+msgstr ""
+
+msgid "One banner is shown at a time: the first on the list that fits the page, the device and the dates and was not closed."
+msgstr ""
+
+msgid "No banners yet. Add the first one below."
+msgstr ""
+
+msgid "Preview for me"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Move up"
+msgstr ""
+
+msgid "Move down"
+msgstr ""
+
+msgid "Duplicate"
+msgstr ""
+
+msgid "Delete banner"
+msgstr ""
+
+msgid "Delete this banner? This cannot be undone."
+msgstr ""
+
+msgid "Add a banner"
+msgstr ""
+
+msgid "Choose a template. Everything can be changed later."
+msgstr ""
+
+msgid "Banner"
+msgstr ""
+
+msgid "Saves all banners to a file. Enabling, the lists of pages and statistics are not included."
+msgstr ""
+
+msgid "Adds the banners from the file to the list as disabled. Existing banners stay unchanged. Images keep the addresses from the source site. Files from the Xmas Banner plugin are also accepted."
+msgstr ""
+
+msgid "Import banners"
+msgstr ""
+
+msgid "Banner name:"
+msgstr ""
+
+msgid "Visible only in the panel."
+msgstr ""
+
+msgid "Counting is off. Turn it on in the Statistics tab on the list of banners."
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Creates a disabled copy of the last saved version of this banner."
+msgstr ""
+
+msgid "Deleting"
+msgstr ""
+
+msgid "Deletes the banner with its statistics."
+msgstr ""
+
+msgid "Your own banners fixed to the top or bottom of the page, each with its own content, look, pages and display dates."
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Font size (px):"
+msgstr ""
+
+msgid "0: the size of the theme."
+msgstr ""
+
+msgid "Text alignment:"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Center"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Inner spacing (px):"
+msgstr ""
+
+msgid "1 to 4 numbers, like in CSS: top right bottom left. Empty: no spacing."
+msgstr ""
+
+msgid "Bold text color:"
+msgstr ""
+
+msgid "Empty: the font color."
+msgstr ""
+
+msgid "Bold text size (px):"
+msgstr ""
+
+msgid "0: the same as the rest of the text."
+msgstr ""
+
+msgid "Smaller screens"
+msgstr ""
+
+msgid "Close icon"
+msgstr ""
+
+msgid "Custom CSS is no longer supported in the banner settings. Your previous code is shown below and is no longer used. You can copy it to Appearance > Customize > Additional CSS. It disappears after you save this banner."
+msgstr ""
+
+msgid "Restores the settings of the template this banner was created from, including the content and the text settings, and disables the banner. Statistics are kept."
+msgstr ""
+
+msgid "Ignore line breaks:"
+msgstr ""
+
+msgid "Line height (px):"
+msgstr ""
+
+msgid "0: automatic."
+msgstr ""
+
+msgid "Empty fields keep the value from the wider screen."
+msgstr ""
+
+msgid "Add breakpoint"
+msgstr ""
+
+msgid "Remove breakpoint"
+msgstr ""
+
+msgid "Up to screen width (px):"
+msgstr ""
+
+msgid "Background image shift (px):"
+msgstr ""
+
+msgid "Background image width (px):"
+msgstr ""
+
+msgid "1 to 4 numbers, like in CSS: top right bottom left."
+msgstr ""
+
+msgid "Negative: to the left. The background image on phones is used instead up to 767 px, if set."
+msgstr ""
+
+msgid "Distance from the top (px):"
+msgstr ""
+
+msgid "Measured from the top edge of the banner."
+msgstr ""
+
+msgid "Distance from the right (px):"
+msgstr ""
+
+msgid "Measured from the right edge of the banner or of the container."
+msgstr ""
+
+msgid "Icon size (px):"
+msgstr ""
+
+msgid "0: 14 px."
+msgstr ""

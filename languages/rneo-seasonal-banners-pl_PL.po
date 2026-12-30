@@ -1,0 +1,686 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rneo-seasonal-banners\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 12:00+0000\n"
+"PO-Revision-Date: 2026-12-14 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Polski\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10 >= 2 && n%10<=4 "
+"&&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.8; wp-4.9.16\n"
+"X-Domain: rneo-seasonal-banners"
+
+msgid "Background color:"
+msgstr "Kolor tła:"
+
+msgid "Background image:"
+msgstr "Obraz tła:"
+
+msgid "Banner content:"
+msgstr "Treść banera:"
+
+msgid "Choose from library"
+msgstr "Wybierz z biblioteki"
+
+msgid "Close icon color (X):"
+msgstr "Kolor zamknięcia (X):"
+
+msgid "Close inside container:"
+msgstr "Zamknięcie w kontenerze:"
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Enable banner:"
+msgstr "Włącz baner:"
+
+msgid "Font color:"
+msgstr "Kolor czcionki:"
+
+msgid "https://rneo.pl"
+msgstr "https://rneo.pl"
+
+msgid "Save settings"
+msgstr "Zapisz ustawienia"
+
+msgid "Rneo.pl"
+msgstr "Rneo.pl"
+
+msgid "Choose an image from the media library"
+msgstr "Wybierz obraz z biblioteki mediów"
+
+msgid "Close"
+msgstr "Zamknij"
+
+msgid "Use this image"
+msgstr "Użyj tego obrazu"
+
+msgid "Preview is on: you can see the banner."
+msgstr "Podgląd włączony: widzisz baner."
+
+msgid "Preview only for me:"
+msgstr "Podgląd tylko dla mnie:"
+
+msgid "Your account sees the banner even when it is disabled or outside the dates. Each administrator has their own switch. Closing the banner is not remembered in preview."
+msgstr "Twoje konto widzi baner także wtedy, gdy jest wyłączony lub poza datami. Każdy administrator ma własny przełącznik. W podglądzie zamknięcie banera nie jest zapamiętywane."
+
+msgid "Display from:"
+msgstr "Wyświetlaj od:"
+
+msgid "Empty: starts immediately."
+msgstr "Puste: od razu."
+
+msgid "Display to:"
+msgstr "Wyświetlaj do:"
+
+msgid "Empty: no end date."
+msgstr "Puste: bez końca."
+
+msgid "Current site time:"
+msgstr "Aktualny czas witryny:"
+
+msgid "Close icon hover color (X):"
+msgstr "Kolor zamknięcia po najechaniu (X):"
+
+msgid "Empty: no change on hover."
+msgstr "Puste: bez zmiany po najechaniu."
+
+msgid "Display"
+msgstr "Wyświetlanie"
+
+msgid "Appearance"
+msgstr "Wygląd"
+
+msgid "Content"
+msgstr "Treść"
+
+msgid "Information"
+msgstr "Informacje"
+
+msgid "View site"
+msgstr "Zobacz stronę"
+
+msgid "Visibility"
+msgstr "Widoczność"
+
+msgid "Schedule"
+msgstr "Harmonogram"
+
+msgid "Background"
+msgstr "Tło"
+
+msgid "Version:"
+msgstr "Wersja:"
+
+msgid "Manual:"
+msgstr "Instrukcja:"
+
+msgid "Banner preview"
+msgstr "Podgląd banera"
+
+msgid "Desktop"
+msgstr "Komputer"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Exactly as on the site, with the theme styles."
+msgstr "Tak jak na stronie, ze stylami motywu."
+
+msgid "The site could not be loaded: preview without the theme styles."
+msgstr "Nie udało się wczytać strony: podgląd bez stylów motywu."
+
+msgid "Large screen"
+msgstr "Duży ekran"
+
+msgid "Changes"
+msgstr "Zmiany"
+
+msgid "The page cache (WP Rocket, LiteSpeed, W3 Total Cache, WP Super Cache, WP Fastest Cache, SiteGround, Cache Enabler) is cleared after saving and on both dates."
+msgstr "Pamięć podręczna stron (WP Rocket, LiteSpeed, W3 Total Cache, WP Super Cache, WP Fastest Cache, SiteGround, Cache Enabler) jest czyszczona po zapisie i w obu datach."
+
+msgid "Theme header"
+msgstr "Nagłówek motywu"
+
+msgid "CSS selectors. Empty: off."
+msgstr "Selektory CSS. Puste: wyłączone."
+
+msgid "Sticky element:"
+msgstr "Przyklejony element:"
+
+msgid "Moved below the banner while it is visible."
+msgstr "Przesuwany pod baner, gdy jest widoczny."
+
+msgid "Header with a fixed height:"
+msgstr "Nagłówek o stałej wysokości:"
+
+msgid "Gets automatic height and a static position."
+msgstr "Dostaje automatyczną wysokość i statyczne położenie."
+
+msgid "Sticky bar in the header:"
+msgstr "Przyklejony pasek w nagłówku:"
+
+msgid "Displayed above the banner."
+msgstr "Wyświetlany nad banerem."
+
+msgid "Slide in after page load:"
+msgstr "Wysuwaj po wczytaniu strony:"
+
+msgid "Yes: the banner slides in once the whole page has loaded and moves the content down. No: the banner is visible immediately, without moving the content."
+msgstr "Tak: baner wysuwa się po wczytaniu całej strony i przesuwa treść w dół. Nie: baner widać od razu, bez przesuwania treści."
+
+msgid "Background image on phones:"
+msgstr "Obraz tła na telefonie:"
+
+msgid "Up to 767 px, fills the whole banner. Empty: the same image."
+msgstr "Do 767 px, wypełnia cały baner. Puste: ten sam obraz."
+
+msgid "Where and for how long"
+msgstr "Gdzie i na jak długo"
+
+msgid "Show on:"
+msgstr "Pokazuj na:"
+
+msgid "Whole site"
+msgstr "Cała strona"
+
+msgid "Home page only"
+msgstr "Tylko strona główna"
+
+msgid "Selected pages only"
+msgstr "Tylko wybrane strony"
+
+msgid "Whole site except selected pages"
+msgstr "Cała strona oprócz wybranych"
+
+msgid "Hide on phones:"
+msgstr "Ukryj na telefonach:"
+
+msgid "Screens up to 767 px."
+msgstr "Ekrany do 767 px."
+
+msgid "Hide on tablets and computers:"
+msgstr "Ukryj na tabletach i komputerach:"
+
+msgid "Screens from 768 px."
+msgstr "Ekrany od 768 px."
+
+msgid "Remember closing (days):"
+msgstr "Pamiętaj zamknięcie (dni):"
+
+msgid "0: until the browser is closed."
+msgstr "0: do zamknięcia przeglądarki."
+
+msgid "Button"
+msgstr "Przycisk"
+
+msgid "Shown when the text and the address are filled in."
+msgstr "Widoczny, gdy wpisano tekst i adres."
+
+msgid "Button text:"
+msgstr "Tekst przycisku:"
+
+msgid "Button address (URL):"
+msgstr "Adres przycisku (URL):"
+
+msgid "Open in a new tab:"
+msgstr "Otwieraj w nowej karcie:"
+
+msgid "Button color:"
+msgstr "Kolor przycisku:"
+
+msgid "Button text color:"
+msgstr "Kolor tekstu przycisku:"
+
+msgid "The banner is hidden at this width."
+msgstr "Przy tej szerokości baner jest ukryty."
+
+msgid "You do not have permission to do this."
+msgstr "Nie masz uprawnień do tej operacji."
+
+msgid "Statistics"
+msgstr "Statystyki"
+
+msgid "Tools"
+msgstr "Narzędzia"
+
+msgid "Default settings restored."
+msgstr "Przywrócono ustawienia domyślne."
+
+msgid "Statistics cleared."
+msgstr "Statystyki wyczyszczone."
+
+msgid "The file could not be imported. Choose a file exported from this plugin."
+msgstr "Nie udało się zaimportować pliku. Wybierz plik wyeksportowany z tej wtyczki."
+
+msgid "Polylang: enter the translations in Languages > Translations. Save the settings here first."
+msgstr "Polylang: tłumaczenia wpisz w Języki > Tłumaczenia. Najpierw zapisz ustawienia tutaj."
+
+msgid "WPML: enter the translations in WPML > String Translation. Save the settings here first."
+msgstr "WPML: tłumaczenia wpisz w WPML > Tłumaczenie ciągów. Najpierw zapisz ustawienia tutaj."
+
+msgid "Count views and closings:"
+msgstr "Licz wyświetlenia i zamknięcia:"
+
+msgid "Only daily totals are stored, without personal data or cookies. Each view sends one request to the server. Administrators are not counted."
+msgstr "Zapisywane są tylko sumy dzienne, bez danych osobowych i cookies. Każde wyświetlenie wysyła jedno zapytanie do serwera. Administratorzy nie są liczeni."
+
+msgid "Results"
+msgstr "Wyniki"
+
+msgid "Kept for 90 days."
+msgstr "Przechowywane przez 90 dni."
+
+msgid "Period"
+msgstr "Okres"
+
+msgid "Views"
+msgstr "Wyświetlenia"
+
+msgid "Closings"
+msgstr "Zamknięcia"
+
+msgid "Button clicks"
+msgstr "Kliknięcia przycisku"
+
+msgid "Today"
+msgstr "Dzisiaj"
+
+msgid "Last 7 days"
+msgstr "Ostatnie 7 dni"
+
+msgid "Last 30 days"
+msgstr "Ostatnie 30 dni"
+
+msgid "Last 90 days"
+msgstr "Ostatnie 90 dni"
+
+msgid "Clear all statistics?"
+msgstr "Wyczyścić wszystkie statystyki?"
+
+msgid "Clear statistics"
+msgstr "Wyczyść statystyki"
+
+msgid "No data yet."
+msgstr "Brak danych."
+
+msgid "Export"
+msgstr "Eksport"
+
+msgid "Download file"
+msgstr "Pobierz plik"
+
+msgid "Import"
+msgstr "Import"
+
+msgid "Default settings"
+msgstr "Ustawienia domyślne"
+
+msgid "Restore defaults"
+msgstr "Przywróć domyślne"
+
+msgid "Restore all settings to default? This cannot be undone."
+msgstr "Przywrócić wszystkie ustawienia domyślne? Tego nie można cofnąć."
+
+msgid "Christmas"
+msgstr "Boże Narodzenie"
+
+msgid "Easter"
+msgstr "Wielkanoc"
+
+msgid "Black Friday"
+msgstr "Black Friday"
+
+msgid "Own banner"
+msgstr "Własny baner"
+
+msgid "%s (copy)"
+msgstr "%s (kopia)"
+
+msgid "Banners"
+msgstr "Banery"
+
+msgid "Rneo Seasonal Banners"
+msgstr "Banery sezonowe"
+
+msgid "Seasonal Banners"
+msgstr "Banery sezonowe"
+
+msgid "Rneo Seasonal Banners: two copies of the plugin are active. Deactivate one of them. The banners are kept."
+msgstr "Banery sezonowe: włączone są dwie kopie wtyczki. Wyłącz jedną z nich. Banery zostaną zachowane."
+
+msgid "Position"
+msgstr "Pozycja"
+
+msgid "Show the banner:"
+msgstr "Pokaż baner:"
+
+msgid "At the top of the page"
+msgstr "Na górze strony"
+
+msgid "At the bottom of the screen"
+msgstr "Na dole ekranu"
+
+msgid "The bottom banner does not move the theme header. It adds a space at the end of the page so that the footer is not covered."
+msgstr "Dolny baner nie przesuwa nagłówka motywu. Dodaje odstęp na końcu strony, żeby nie zasłaniać stopki."
+
+msgid "We wish all our customers a joyful Christmas,"
+msgstr "Wszystkim naszym Klientom życzymy radosnych Świąt Bożego Narodzenia,"
+
+msgid "a lot of success at work and in private life, and all the best in the coming New Year."
+msgstr "wielu sukcesów zarówno w biznesie, jak i w życiu osobistym, a także pomyślności i spełnienia w nadchodzącym Nowym Roku."
+
+msgid "Happy New Year!"
+msgstr "Szczęśliwego Nowego Roku!"
+
+msgid "Thank you for being with us."
+msgstr "Dziękujemy, że jesteście z nami."
+
+msgid "Valentine is coming!"
+msgstr "Walentynki tuż-tuż!"
+
+msgid "Give someone you love something special."
+msgstr "Podaruj bliskiej osobie coś wyjątkowego."
+
+msgid "Happy Easter,"
+msgstr "Zdrowych, pogodnych Świąt Wielkanocnych,"
+
+msgid "full of faith, hope and love."
+msgstr "pełnych wiary, nadziei i miłości."
+
+msgid "We are on vacation."
+msgstr "Jesteśmy na urlopie."
+
+msgid "We will reply to messages when we are back. Have a great summer!"
+msgstr "Na wiadomości odpowiemy po powrocie. Udanych wakacji!"
+
+msgid "The best prices for a few days only."
+msgstr "Najlepsze ceny tylko przez kilka dni."
+
+msgid "Business break."
+msgstr "Przerwa w pracy."
+
+msgid "Orders placed during this time will be processed after the break."
+msgstr "Zamówienia złożone w tym czasie zrealizujemy po przerwie."
+
+msgid "See the offer"
+msgstr "Zobacz ofertę"
+
+msgid "Banner content"
+msgstr "Treść banera"
+
+msgid "New Year"
+msgstr "Nowy Rok"
+
+msgid "Valentine Day"
+msgstr "Walentynki"
+
+msgid "Vacation"
+msgstr "Urlop"
+
+msgid "Business break"
+msgstr "Przerwa w pracy"
+
+msgid "Last 30 days: views %1$s, clicks %2$s"
+msgstr "Ostatnie 30 dni: wyświetlenia %1$s, kliknięcia %2$s"
+
+msgid "Drag to change the order"
+msgstr "Przeciągnij, aby zmienić kolejność"
+
+msgid "Countdown"
+msgstr "Odliczanie"
+
+msgid "Count down to the end date:"
+msgstr "Odliczaj do daty końca:"
+
+msgid "Needs the \"Display to\" date in Schedule. The banner disappears when the time runs out."
+msgstr "Wymaga daty „Wyświetlaj do” w Harmonogramie. Gdy czas minie, baner znika."
+
+msgid "every year"
+msgstr "co roku"
+
+msgid "Overlaps with: %s. The banner higher on the list is shown first."
+msgstr "Nakłada się z: %s. Pierwszeństwo ma baner wyżej na liście."
+
+msgid "Repeat every year:"
+msgstr "Powtarzaj co roku:"
+
+msgid "Needs both dates, less than a year apart. After the end date the banner waits for the same dates next year."
+msgstr "Wymaga obu dat, w odstępie krótszym niż rok. Po dacie końca baner czeka na te same dni w następnym roku."
+
+msgid "Scheduled: %d"
+msgstr "Zaplanowane: %d"
+
+msgid "Disabled"
+msgstr "Wyłączony"
+
+msgid "End date before the start date"
+msgstr "Data „do” wcześniejsza niż „od”"
+
+msgid "Ended"
+msgstr "Zakończony"
+
+msgid "Waiting for the start date"
+msgstr "Czeka na datę rozpoczęcia"
+
+msgid "Visible to visitors"
+msgstr "Widoczny dla odwiedzających"
+
+msgid "Settings saved."
+msgstr "Ustawienia zapisane."
+
+msgid "Banner added. It is disabled."
+msgstr "Baner dodany. Jest wyłączony."
+
+msgid "Copy created. It is disabled."
+msgstr "Kopia utworzona. Jest wyłączona."
+
+msgid "Banner deleted."
+msgstr "Baner usunięty."
+
+msgid "Banner status changed."
+msgstr "Stan banera zmieniony."
+
+msgid "Order changed."
+msgstr "Kolejność zmieniona."
+
+msgid "Banners imported. They are disabled."
+msgstr "Banery zaimportowane. Są wyłączone."
+
+msgid "This banner no longer exists."
+msgstr "Ten baner już nie istnieje."
+
+msgid "All banners"
+msgstr "Wszystkie banery"
+
+msgid "Visible to visitors: %d"
+msgstr "Widoczne dla odwiedzających: %d"
+
+msgid "Your banners"
+msgstr "Twoje banery"
+
+msgid "One banner is shown at a time: the first on the list that fits the page, the device and the dates and was not closed."
+msgstr "Pokazuje się jeden baner naraz: pierwszy z listy, który pasuje do strony, urządzenia i dat i nie został zamknięty."
+
+msgid "No banners yet. Add the first one below."
+msgstr "Nie ma jeszcze banerów. Dodaj pierwszy poniżej."
+
+msgid "Preview for me"
+msgstr "Podgląd dla mnie"
+
+msgid "Edit"
+msgstr "Edytuj"
+
+msgid "Disable"
+msgstr "Wyłącz"
+
+msgid "Enable"
+msgstr "Włącz"
+
+msgid "Move up"
+msgstr "W górę"
+
+msgid "Move down"
+msgstr "W dół"
+
+msgid "Duplicate"
+msgstr "Duplikuj"
+
+msgid "Delete banner"
+msgstr "Usuń baner"
+
+msgid "Delete this banner? This cannot be undone."
+msgstr "Usunąć ten baner? Tego nie można cofnąć."
+
+msgid "Add a banner"
+msgstr "Dodaj baner"
+
+msgid "Choose a template. Everything can be changed later."
+msgstr "Wybierz szablon. Wszystko można potem zmienić."
+
+msgid "Banner"
+msgstr "Baner"
+
+msgid "Saves all banners to a file. Enabling, the lists of pages and statistics are not included."
+msgstr "Zapisuje wszystkie banery do pliku. Plik nie zawiera włączenia, list stron i statystyk."
+
+msgid "Adds the banners from the file to the list as disabled. Existing banners stay unchanged. Images keep the addresses from the source site. Files from the Xmas Banner plugin are also accepted."
+msgstr "Dodaje banery z pliku do listy jako wyłączone. Obecne banery pozostają bez zmian. Obrazy zachowują adresy ze strony źródłowej. Przyjmowane są też pliki z wtyczki Baner świąteczny."
+
+msgid "Import banners"
+msgstr "Importuj banery"
+
+msgid "Banner name:"
+msgstr "Nazwa banera:"
+
+msgid "Visible only in the panel."
+msgstr "Widoczna tylko w panelu."
+
+msgid "Counting is off. Turn it on in the Statistics tab on the list of banners."
+msgstr "Liczenie jest wyłączone. Włącz je w zakładce Statystyki na liście banerów."
+
+msgid "Copy"
+msgstr "Kopia"
+
+msgid "Creates a disabled copy of the last saved version of this banner."
+msgstr "Tworzy wyłączoną kopię ostatnio zapisanej wersji tego banera."
+
+msgid "Deleting"
+msgstr "Usuwanie"
+
+msgid "Deletes the banner with its statistics."
+msgstr "Usuwa baner razem z jego statystykami."
+
+msgid "Your own banners fixed to the top or bottom of the page, each with its own content, look, pages and display dates."
+msgstr "Własne banery u góry lub na dole strony, każdy z własną treścią, wyglądem, stronami i datami wyświetlania."
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Font size (px):"
+msgstr "Wielkość czcionki (px):"
+
+msgid "0: the size of the theme."
+msgstr "0: wielkość z motywu."
+
+msgid "Text alignment:"
+msgstr "Wyrównanie tekstu:"
+
+msgid "Left"
+msgstr "Do lewej"
+
+msgid "Center"
+msgstr "Do środka"
+
+msgid "Right"
+msgstr "Do prawej"
+
+msgid "Inner spacing (px):"
+msgstr "Odstęp wewnętrzny (px):"
+
+msgid "1 to 4 numbers, like in CSS: top right bottom left. Empty: no spacing."
+msgstr "Od 1 do 4 liczb, jak w CSS: góra prawo dół lewo. Puste: bez odstępu."
+
+msgid "Bold text color:"
+msgstr "Kolor pogrubionego tekstu:"
+
+msgid "Empty: the font color."
+msgstr "Puste: kolor czcionki."
+
+msgid "Bold text size (px):"
+msgstr "Wielkość pogrubionego tekstu (px):"
+
+msgid "0: the same as the rest of the text."
+msgstr "0: taka sama jak reszta tekstu."
+
+msgid "Smaller screens"
+msgstr "Mniejsze ekrany"
+
+msgid "Close icon"
+msgstr "Ikona zamknięcia"
+
+msgid "Custom CSS is no longer supported in the banner settings. Your previous code is shown below and is no longer used. You can copy it to Appearance > Customize > Additional CSS. It disappears after you save this banner."
+msgstr "Własny CSS nie jest już dostępny w ustawieniach banera. Twój dotychczasowy kod jest poniżej i nie jest już używany. Możesz go skopiować do Wygląd > Dostosuj > Dodatkowy CSS. Zniknie po zapisaniu tego banera."
+
+msgid "Restores the settings of the template this banner was created from, including the content and the text settings, and disables the banner. Statistics are kept."
+msgstr "Przywraca ustawienia szablonu, z którego powstał baner, także treść i ustawienia tekstu, oraz wyłącza baner. Statystyki zostają."
+
+msgid "Ignore line breaks:"
+msgstr "Pomijaj złamania linii:"
+
+msgid "Line height (px):"
+msgstr "Wysokość linii (px):"
+
+msgid "0: automatic."
+msgstr "0: automatycznie."
+
+msgid "Empty fields keep the value from the wider screen."
+msgstr "Puste pola zostawiają wartość z szerszego ekranu."
+
+msgid "Add breakpoint"
+msgstr "Dodaj breakpoint"
+
+msgid "Remove breakpoint"
+msgstr "Usuń breakpoint"
+
+msgid "Up to screen width (px):"
+msgstr "Do szerokości ekranu (px):"
+
+msgid "Background image shift (px):"
+msgstr "Przesunięcie obrazka tła (px):"
+
+msgid "Background image width (px):"
+msgstr "Szerokość obrazka tła (px):"
+
+msgid "1 to 4 numbers, like in CSS: top right bottom left."
+msgstr "Od 1 do 4 liczb, jak w CSS: góra prawo dół lewo."
+
+msgid "Negative: to the left. The background image on phones is used instead up to 767 px, if set."
+msgstr "Ujemne: w lewo. Do 767 px zamiast tego używany jest obraz tła na telefonach, jeśli jest ustawiony."
+
+msgid "Distance from the top (px):"
+msgstr "Odległość od góry (px):"
+
+msgid "Measured from the top edge of the banner."
+msgstr "Liczona od górnej krawędzi banera."
+
+msgid "Distance from the right (px):"
+msgstr "Odległość od prawej (px):"
+
+msgid "Measured from the right edge of the banner or of the container."
+msgstr "Liczona od prawej krawędzi banera albo kontenera."
+
+msgid "Icon size (px):"
+msgstr "Wielkość ikony (px):"
+
+msgid "0: 14 px."
+msgstr "0: 14 px."

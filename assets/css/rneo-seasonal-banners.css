@@ -1,0 +1,121 @@
+#rneowp_banner_option{--rneowp-accent:#0073aa;--rneowp-accent-text:#ffffff;--rneowp-base:#23282d;--rneowp-base-text:#ffffff;color:#2c3338;}
+#rneowp_banner_option *{box-sizing:border-box;}
+#rneowp_banner_option .wp-header-end{border:0;margin:0;visibility:hidden;}
+#rneowp_banner_option .rneowp-header{align-items:center;background:var(--rneowp-base);border-radius:10px;color:var(--rneowp-base-text);display:flex;flex-wrap:wrap;gap:20px;margin:16px 0;padding:26px 30px;}
+#rneowp_banner_option .rneowp-logo{align-items:center;background:var(--rneowp-accent);border-radius:12px;color:var(--rneowp-accent-text);display:flex;font-size:32px;height:60px;justify-content:center;width:60px;}
+#rneowp_banner_option .rneowp-logo-item svg{display:block;height:36px;width:36px;}
+#rneowp_banner_option .rneowp-heading{flex:1 1 300px;}
+#rneowp_banner_option .rneowp-title{color:inherit;font-size:25px;font-weight:600;line-height:32px;}
+#rneowp_banner_option .rneowp-version{font-size:13px;font-weight:400;opacity:0.8;}
+#rneowp_banner_option .rneowp-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+#rneowp_banner_option .rneowp-badge{background:#ffffff;border-radius:20px;color:#2c3338;font-size:12px;font-weight:600;line-height:18px;padding:4px 12px;}
+#rneowp_banner_option .rneowp-badge:before{background:#8c8f94;border-radius:50%;content:"";display:inline-block;height:8px;margin-right:7px;width:8px;}
+#rneowp_banner_option .rneowp-active:before{background:#00a32a;}
+#rneowp_banner_option .rneowp-scheduled:before, #rneowp_banner_option .rneowp-preview:before{background:#2271b1;}
+#rneowp_banner_option .rneowp-ended:before{background:#dba617;}
+#rneowp_banner_option .rneowp-invalid:before{background:#d63638;}
+#rneowp_banner_option .rneowp-visit{border:1px solid currentColor;border-radius:6px;color:inherit;padding:9px 16px;text-decoration:none;transition:background 0.2s;}
+#rneowp_banner_option .rneowp-visit:hover, #rneowp_banner_option .rneowp-visit:focus{background:var(--rneowp-accent);border-color:var(--rneowp-accent);color:var(--rneowp-accent-text);}
+#rneowp_banner_option .rneowp-visit .dashicons{font-size:17px;vertical-align:middle;}
+#rneowp_banner_option .rneowp-tabs{background:#ffffff;border:1px solid #dcdcde;border-radius:10px;display:flex;flex-wrap:wrap;gap:4px;margin-bottom:16px;padding:6px;}
+#rneowp_banner_option .rneowp-tab{align-items:center;background:none;border:0;border-radius:6px;color:#50575e;cursor:pointer;display:flex;font-size:14px;gap:7px;line-height:20px;padding:10px 16px;transition:background 0.2s, color 0.2s;}
+#rneowp_banner_option .rneowp-tab:hover{background:#f0f0f1;color:#1d2327;}
+#rneowp_banner_option .rneowp-tab:focus{box-shadow:0 0 0 2px var(--rneowp-accent);outline:0;}
+#rneowp_banner_option .rneowp-tab[aria-selected="true"]{background:var(--rneowp-accent);color:var(--rneowp-accent-text);}
+#rneowp_banner_option .rneowp-panels{position:relative;}
+#rneowp_banner_option.rneowp-ready .rneowp-panel:not(.rneowp-open){height:0;left:0;overflow:hidden;position:absolute;right:0;top:0;visibility:hidden;}
+#rneowp_banner_option.rneowp-ready .rneowp-panel:not(.rneowp-open) *{visibility:hidden!important;}
+#rneowp_banner_option .rneowp-card{background:#ffffff;border:1px solid #dcdcde;border-radius:10px;margin-bottom:16px;padding:22px 26px;}
+#rneowp_banner_option .rneowp-card h2{font-size:16px;line-height:22px;margin:0 0 12px;padding:0;}
+#rneowp_banner_option .rneowp-card h2 small{color:#646970;font-size:12px;font-weight:400;margin-left:8px;}
+#rneowp_banner_option .rneowp-row{align-items:flex-start;border-top:1px solid #f0f0f1;display:flex;gap:24px;padding:15px 0;}
+#rneowp_banner_option .rneowp-row:last-child{padding-bottom:0;}
+#rneowp_banner_option .rneowp-label{flex:0 0 240px;font-weight:600;line-height:28px;}
+#rneowp_banner_option .rneowp-field{flex:1 1 auto;line-height:28px;min-width:0;}
+#rneowp_banner_option .rneowp-field .description{color:#646970;font-size:13px;font-style:normal;line-height:19px;margin:5px 0 0;}
+#rneowp_banner_option .rneowp-field input[type="text"]:not(.wp-color-picker), #rneowp_banner_option .rneowp-field input[type="datetime-local"]{border:1px solid #c3c4c7;border-radius:6px;box-shadow:none;height:36px;line-height:24px;margin:0;padding:5px 10px;}
+#rneowp_banner_option .rneowp-field .rneowp-wide{max-width:460px;width:100%;}
+#rneowp_banner_option .rneowp-card > .description{color:#646970;font-style:normal;margin:14px 0 0;}
+#rneowp_banner_option .rneowp-image{display:flex;flex-wrap:wrap;gap:8px;}
+#rneowp_banner_option .rneowp-field .rneowp-image input[type="text"]{flex:1 1 300px;}
+#rneowp_banner_option .rneowp-image .button{border-radius:6px;height:36px;line-height:34px;margin:0;}
+#rneowp_banner_option .rneowp-field select, #rneowp_banner_option .rneowp-field input[type="number"]{border:1px solid #c3c4c7;border-radius:6px;box-shadow:none;height:36px;line-height:24px;margin:0;max-width:100%;padding:5px 10px;}
+#rneowp_banner_option .rneowp-field select{padding-right:30px;}
+#rneowp_banner_option .rneowp-pages{border:1px solid #dcdcde;border-radius:6px;margin-top:10px;max-height:220px;max-width:460px;overflow:auto;padding:8px 12px;}
+#rneowp_banner_option .rneowp-pages label{display:block;line-height:26px;}
+#rneowp_banner_option #rneowp_banner_hidden{background:#f0f0f1;border-radius:8px;color:#646970;line-height:60px;margin:0;text-align:center;}
+#rneowp_banner_option .rneowp-switch{display:inline-block;height:26px;position:relative;vertical-align:middle;width:48px;}
+#rneowp_banner_option .rneowp-switch input{height:26px;left:0;margin:0;opacity:0;position:absolute;top:0;width:48px;}
+#rneowp_banner_option .rneowp-slider{background:#b4b9be;border-radius:26px;cursor:pointer;inset:0;bottom:0;left:0;position:absolute;right:0;top:0;transition:background 0.2s;}
+#rneowp_banner_option .rneowp-slider:before{background:#ffffff;border-radius:50%;box-shadow:0 1px 3px rgba(0,0,0,0.3);content:"";height:20px;left:3px;position:absolute;top:3px;transition:transform 0.2s;width:20px;}
+#rneowp_banner_option .rneowp-switch input:checked + .rneowp-slider{background:#00a32a;}
+#rneowp_banner_option .rneowp-switch input:checked + .rneowp-slider:before{transform:translateX(22px);}
+#rneowp_banner_option .rneowp-switch input:focus + .rneowp-slider{box-shadow:0 0 0 2px #ffffff, 0 0 0 4px #2271b1;}
+#rneowp_banner_option .rneowp-sample-head{align-items:center;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-bottom:14px;}
+#rneowp_banner_option .rneowp-sample-head h2{margin:0;}
+#rneowp_banner_option .rneowp-devices{background:#f0f0f1;border-radius:8px;display:flex;gap:2px;padding:3px;}
+#rneowp_banner_option .rneowp-device{align-items:center;background:none;border:0;border-radius:6px;color:#50575e;cursor:pointer;display:flex;font-size:12px;gap:4px;line-height:20px;padding:4px 10px;}
+#rneowp_banner_option .rneowp-device .dashicons{font-size:16px;height:16px;width:16px;}
+#rneowp_banner_option .rneowp-device:focus{box-shadow:0 0 0 2px var(--rneowp-accent);outline:0;}
+#rneowp_banner_option .rneowp-device[aria-pressed="true"]{background:#ffffff;box-shadow:0 1px 2px rgba(0,0,0,0.15);color:#1d2327;}
+#rneowp_banner_option .rneowp-device small{font-size:11px;opacity:0.7;}
+#rneowp_banner_option .rneowp-devices{flex-wrap:wrap;}
+#rneowp_banner_option #rneowp_banner_sample{min-height:40px;overflow:hidden;position:relative;}
+#rneowp_banner_option #rneowp_banner_frame{border:0;display:block;left:0;max-width:none;position:absolute;top:0;transform-origin:0 0;}
+#rneowp_banner_option .rneowp-sub{border-left:3px solid #dcdcde;padding-left:20px;}
+#rneowp_banner_option .rneowp-sub .rneowp-label{flex-basis:217px;}
+#rneowp_banner_option .rneowp-legacy textarea{font-family:Consolas, Monaco, monospace;font-size:13px;line-height:20px;margin:0 0 10px;width:100%;}
+#rneowp_banner_option .CodeMirror{border:1px solid #c3c4c7;border-radius:6px;height:460px;}
+#rneowp_banner_option .rneowp-save{background:#ffffff;border:1px solid #dcdcde;border-radius:10px;bottom:10px;box-shadow:0 2px 12px rgba(0,0,0,0.08);padding:14px 26px;position:sticky;text-align:right;z-index:20;}
+#rneowp_banner_option .rneowp-save .button-primary{background:var(--rneowp-accent);border-color:var(--rneowp-accent);border-radius:6px;box-shadow:none;color:var(--rneowp-accent-text);font-size:14px;height:40px;line-height:38px;padding:0 24px;text-shadow:none;}
+#rneowp_banner_option .rneowp-save .button-primary:hover, #rneowp_banner_option .rneowp-save .button-primary:focus{background:var(--rneowp-accent);border-color:var(--rneowp-accent);opacity:0.88;}
+#rneowp_banner_option .rneowp-changelog h3{border-top:1px solid #f0f0f1;color:#1d2327;font-size:15px;margin:18px 0 8px;padding-top:16px;}
+#rneowp_banner_option .rneowp-changelog h4{font-size:13px;margin:12px 0 4px;}
+#rneowp_banner_option .rneowp-changelog ul{list-style:disc;margin:0 0 0 20px;}
+#rneowp_banner_option .rneowp-changelog li{line-height:20px;margin:0 0 4px;}
+@media (min-width:783px) and (min-height:700px){
+#rneowp_banner_option .rneowp-sample-card{box-shadow:0 2px 12px rgba(0,0,0,0.08);position:sticky;top:42px;z-index:15;}
+}
+#rneowp_banner_option .rneowp-actions{align-items:center;display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;}
+#rneowp_banner_option .rneowp-stats{border-collapse:collapse;width:100%;}
+#rneowp_banner_option .rneowp-stats :is(th, td){border-bottom:1px solid #e2e4e7;padding:8px 10px;text-align:right;}
+#rneowp_banner_option .rneowp-stats th:first-child{text-align:left;}
+#rneowp_banner_option .rneowp-stats tbody th{font-weight:400;}
+#rneowp_banner_option .rneowp-stats tbody:first-of-type :is(th, td){font-weight:600;}
+#rneowp_banner_option .rneowp-stats small{color:#646970;font-weight:400;}
+#rneowp_banner_option .rneowp-item{align-items:center;border-top:1px solid #f0f0f1;display:flex;flex-wrap:wrap;gap:14px;padding:14px 0;}
+#rneowp_banner_option .rneowp-handle{color:#a7aaad;cursor:move;flex:0 0 20px;}
+#rneowp_banner_option .rneowp-handle:hover{color:var(--rneowp-accent);}
+#rneowp_banner_option .rneowp-item.ui-sortable-helper{background:#ffffff;box-shadow:0 2px 12px rgba(0,0,0,0.15);}
+#rneowp_banner_option .rneowp-placeholder{background:#f0f0f1;border-radius:8px;}
+#rneowp_banner_option .rneowp-item:last-child{padding-bottom:0;}
+#rneowp_banner_option .rneowp-color{align-items:center;border:1px solid rgba(0,0,0,0.12);border-radius:8px;display:flex;flex:0 0 46px;height:46px;justify-content:center;}
+#rneowp_banner_option .rneowp-color svg{display:block;}
+#rneowp_banner_option .rneowp-item-main{flex:1 1 320px;min-width:0;}
+#rneowp_banner_option .rneowp-item-name{font-size:15px;font-weight:600;margin-right:8px;text-decoration:none;}
+#rneowp_banner_option .rneowp-item .rneowp-badge{background:#f0f0f1;display:inline-block;margin-right:4px;}
+#rneowp_banner_option .rneowp-item-actions .button{align-items:center;border-radius:6px;box-shadow:none;display:inline-flex;font-size:13px;height:36px;justify-content:center;line-height:20px;margin:0;min-height:36px;min-width:78px;padding:0 14px;}
+#rneowp_banner_option .rneowp-item-actions .rneowp-icon{min-width:0;padding:0;width:36px;}
+#rneowp_banner_option .rneowp-item-actions .rneowp-main{background:var(--rneowp-accent);border-color:var(--rneowp-accent);color:var(--rneowp-accent-text);}
+#rneowp_banner_option .rneowp-item-actions .rneowp-main:hover, #rneowp_banner_option .rneowp-item-actions .rneowp-main:focus{background:var(--rneowp-accent);border-color:var(--rneowp-accent);opacity:0.88;color:var(--rneowp-accent-text);}
+#rneowp_banner_option .rneowp-item-actions .rneowp-delete:hover, #rneowp_banner_option .rneowp-item-actions .rneowp-delete:focus{border-color:#d63638;color:#d63638;}
+#rneowp_banner_option .rneowp-template svg{display:block;flex:0 0 26px;}
+#rneowp_banner_option .rneowp-item-dates{color:#646970;font-size:13px;margin-top:4px;}
+#rneowp_banner_option .rneowp-item-warning{color:#8a5a00;font-size:13px;margin-top:4px;}
+#rneowp_banner_option .rneowp-item-actions{display:flex;flex-wrap:wrap;gap:6px;}
+#rneowp_banner_option .rneowp-icon .dashicons{font-size:18px;height:18px;line-height:18px;width:18px;}
+#rneowp_banner_option .rneowp-templates{display:grid;gap:12px;grid-template-columns:repeat(4, 1fr);}
+#rneowp_banner_option .rneowp-template{align-items:center;border:1px solid rgba(0,0,0,0.12);border-radius:8px;cursor:pointer;display:flex;font-size:15px;font-weight:600;gap:10px;justify-content:center;line-height:26px;padding:22px 16px;transition:opacity 0.2s;}
+#rneowp_banner_option .rneowp-template:hover{opacity:0.85;}
+#rneowp_banner_option .rneowp-template:focus{box-shadow:none;outline:0;}
+#rneowp_banner_option .rneowp-template:focus-visible{opacity:0.85;text-decoration:underline;}
+@media (max-width:782px){
+#rneowp_banner_option .rneowp-header, #rneowp_banner_option .rneowp-card{padding:18px;}
+#rneowp_banner_option .rneowp-row{display:block;}
+#rneowp_banner_option .rneowp-handle{display:none;}
+#rneowp_banner_option .rneowp-templates{grid-template-columns:repeat(2, 1fr);}
+#rneowp_banner_option .rneowp-label{display:block;margin-bottom:4px;}
+#rneowp_banner_option .rneowp-tab{flex:1 1 auto;justify-content:center;padding:10px;}
+}
+#rneowp_banner_option .rneowp-breakpoint{border:1px solid #dcdcde;border-radius:6px;margin:0 0 12px;padding:4px 14px;}
+#rneowp_banner_option .rneowp-breakpoint .rneowp-actions{margin:6px 0 8px;}

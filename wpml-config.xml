@@ -1,0 +1,11 @@
+<wpml-config>
+    <admin-texts>
+        <key name="rneowp_banner_items">
+            <key name="*">
+                <key name="content" type="VISUAL"/>
+                <key name="btn_text"/>
+                <key name="btn_url" type="LINK"/>
+            </key>
+        </key>
+    </admin-texts>
+</wpml-config>
